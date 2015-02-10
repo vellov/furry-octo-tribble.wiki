@@ -1,5 +1,6 @@
 ### Info
 Tehnoloogiad: AngularJs, CSS, HTML, Javascript, jQuery, Bootstrap, MySql/Postgre
+
 Meeskonna ja rolli kirjeldus: 
 
 Merit Laidroo - 
