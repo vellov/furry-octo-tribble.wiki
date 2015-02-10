@@ -1,6 +1,4 @@
-Welcome to the furry-octo-tribble wiki!
-
-### Etapp 1
+### Etapp 1 - tähtaeg 15.02
 ### Etapp 2
 ### Etapp 3
 ### Etapp 4
