@@ -1,7 +1,7 @@
 ### Funktsionaalsed nõuded
 1. Tuvastada lahendust kasutada sooviva isiku.
 1. Tuvastatud isikutel peab olema võimalik
-1. 1. Lisada end kandidaadina konkreetsesse piirkonda
+1. 1. * Lisada end kandidaadina konkreetsesse piirkonda
 1. Hääletada konkreetse kandidaadi poolt
 1. Tühistada oma hääl konkreetsele kandidaadile
 1. Nii tuvastatud kui tuvastamata isikutel peab olema võimalik
