@@ -1,5 +1,5 @@
 ### Etapp 1 - tähtaeg 15.02
-[Prototüüp](www.github.com/vellov/furry-octo-tribble/wiki/Prototyyp)
+[Prototüüp](https://github.com/vellov/furry-octo-tribble/wiki/Protot%C3%BC%C3%BCp)
 ### Etapp 2
 ### Etapp 3
 ### Etapp 4
