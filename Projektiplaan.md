@@ -12,7 +12,9 @@ Organisatoorne pool - saame kokku vähemalt 1 kord nädalas, kõigile sobival aj
 
 
 ### Funktsionaalsed nõuded
+
 (tähtajad ei pruugi olla täpsed)
+
 1. Tuvastada lahendust kasutada sooviva isiku.                    -- 4.etapp
 1. Tuvastatud isikutel peab olema võimalik
   1. Lisada end kandidaadina konkreetsesse piirkonda              -- 3.etapp
