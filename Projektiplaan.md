@@ -15,8 +15,13 @@ Organisatoorne pool - saame kokku vähemalt 1 kord nädalas, kõigile sobival aj
 ### Funktsionaalsed nõuded
 
 (tähtajad ei pruugi olla täpsed)
+Rollid 
+* tuvastatud isik 
+* tuvastamata isik 
+* admin
 
 1. Tuvastada lahendust kasutada sooviva isiku.                    -- 4.etapp
+1. Adminil peab olema võimalik teha uusi valmisi (uus teema, kuhu saab kandideerida vms) -- 4.etapp
 1. Tuvastatud isikutel peab olema võimalik
   1. Lisada end kandidaadina konkreetsesse piirkonda              -- 3.etapp
   1. Hääletada konkreetse kandidaadi poolt                        -- 3.etapp
