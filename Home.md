@@ -3,7 +3,7 @@
 ### Etapp 2
 [Projektiplaan](https://github.com/vellov/furry-octo-tribble/wiki/Projektiplaan)
 
-Testkeskkond - link 
+Testkeskkond - [e-haaletamine](http://e-haaletamine.pe.hu/#/)
 ### Etapp 3
 ### Etapp 4
 ### Etapp 5
