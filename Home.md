@@ -1,5 +1,5 @@
 ### Etapp 1 - tähtaeg 15.02
-[Prototüüp](https://github.com/vellov/furry-octo-tribble/wiki/Protot%C3%BC%C3%BCp)
+Prototüüp - [link](https://evalimised.mybalsamiq.com/projects/evalimised/grid)
 ### Etapp 2
 [Projektiplaan](https://github.com/vellov/furry-octo-tribble/wiki/Projektiplaan)
 
