@@ -5,6 +5,7 @@ Tehtud tööd:
 1. [Projektiplaan](https://github.com/vellov/furry-octo-tribble/wiki/Projektiplaan)
 
 1. Testkeskkond - [e-haaletamine](http://e-haaletamine.pe.hu/#/)
+
 ### Etapp 2
 
 ### Etapp 3
