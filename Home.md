@@ -1,5 +1,6 @@
 ### Etapp 1 - tähtaeg 15.02
 Tehtud tööd:
+
 1. Prototüüp - [link](https://evalimised.mybalsamiq.com/projects/evalimised/grid)
 
 1. [Projektiplaan](https://github.com/vellov/furry-octo-tribble/wiki/Projektiplaan)
