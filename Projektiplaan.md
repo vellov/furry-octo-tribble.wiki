@@ -3,11 +3,11 @@ Tehnoloogiad: AngularJs, CSS, HTML, Javascript, jQuery, Bootstrap, MySql/Postgre
 
 ### Meeskonna ja rolli kirjeldus: 
 
-Merit Laidroo - 
+Merit Laidroo - Disainer, arendaja
 
-Aivar Lobjakas - 
+Aivar Lobjakas - Arendaja
 
-Vello Vaherpuu - 
+Vello Vaherpuu - Arendaja
 
 Organisatoorne pool - saame kokku vähemalt 1 kord nädalas, kõigile sobival ajal. Muul ajal toimub suhtlemine Skype vahendusel. Juht puudub.
 
