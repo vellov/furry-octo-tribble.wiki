@@ -9,6 +9,7 @@ Tehtud tööd:
 
 ### Etapp 2
 1.  [Tehtud Tööd](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud)
+
 ### Etapp 3
 ### Etapp 4
 ### Etapp 5
