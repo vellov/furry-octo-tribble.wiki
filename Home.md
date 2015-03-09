@@ -8,7 +8,7 @@ Tehtud tööd:
 1. Testkeskkond - [e-haaletamine](http://e-haaletamine.pe.hu/#/)
 
 ### Etapp 2
-1.  [Tehtud Tööd](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud)
+1.  [Tehtud Tööd](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud-t%C3%B6%C3%B6d)
 
 ### Etapp 3
 ### Etapp 4
