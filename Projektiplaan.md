@@ -28,10 +28,8 @@ Rollid
   1. Tühistada oma hääl konkreetsele kandidaadile                 -- 3.etapp
 1. Nii tuvastatud kui tuvastamata isikutel peab olema võimalik
   1. Kuvada nimekirja kõigist kandidaatidest                      -- 4.etapp
-  1. Otsida kandidaati nime ja/või partei ja/või piirkonna järgi  -- 4.etapp
+  1. Otsida kandidaati nime järgi                                 -- 4.etapp
   1. Jälgida hääletustulemusi reaalajas                           -- 5.etapp
   1. Teha hääletustulemuste hulgast statistikat                   -- 5.etapp
     1. Häälte jagunemine kogu riigis                              -- 5.etapp
-    1. Häälte jagunemine piirkondade lõikes                       -- 5.etapp
-    1. Häälte jagunemine parteide lõikes                          -- 5.etapp
     1. Häälte jagunemine konkreetsete kandidaatide lõikes         -- 5.etapp
