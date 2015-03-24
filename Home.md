@@ -11,6 +11,7 @@ Tehtud tööd:
 1.  [Tehtud Tööd](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud-t%C3%B6%C3%B6d)
 
 ### Etapp 3
+1.  [Tehtud Tööd-2](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud-t%C3%B6%C3%B6d)
 ### Etapp 4
 ### Etapp 5
 ### Etapp 6
