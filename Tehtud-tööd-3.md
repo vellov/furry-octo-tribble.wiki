@@ -13,3 +13,5 @@
 1. Igal valimisel saab anda hääle ainult ühele isikule. Viimasena antud hääl loeb. 
 
 1. Kandidaadi pildiks on tema facebook'i profiili pilt. Tundus mõistlikum, kui hakata pilte andmebaasi salvestama.
+
+1. Tulemuste eraldi leht eemaldatud, näeb hetkel kandidaatide alt hääli. Võib olla peaks tegema valimise sulgemise adminile ja siis lõpetatud valimiste leht, kus näeb tulemusi.
