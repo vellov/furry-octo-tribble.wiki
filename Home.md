@@ -14,7 +14,8 @@ Tehtud tööd:
 1.  [Tehtud Tööd-2](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud-tööd-2)
 
 ### Etapp 4
-1.TESTKESKONNA MUUTUS [e-haaletamine](https://pacific-sea-1219.herokuapp.com)
+**1.TESTKESKONNA MUUTUS [e-haaletamine](https://pacific-sea-1219.herokuapp.com)**
+
 1.  [Tehtud Tööd-3](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud-tööd-3)
 
 ### Etapp 5
