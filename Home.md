@@ -21,4 +21,5 @@ Tehtud tööd:
 ### Etapp 5
 ### Etapp 6
 1.  [Tehtud Tööd-4](https://github.com/vellov/furry-octo-tribble/wiki/Tehtud-tööd-4)
+
 ### Etapp 7
