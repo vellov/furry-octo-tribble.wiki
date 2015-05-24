@@ -25,4 +25,4 @@ Tehtud tööd:
 ### Etapp 7
 Tehtud tööd:
 
-1. Jõudlustestid
+1. [Jõudlustestid](https://github.com/vellov/furry-octo-tribble/wiki/Jõudlustestid)
